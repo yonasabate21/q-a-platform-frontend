@@ -1,0 +1,25 @@
+.header{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+   margin: 0px; 
+}
+.nav-link li{
+    list-style:none ;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    
+}
+.nav-link li button{
+    
+    background: blue;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.btn{
+    color: white;
+}

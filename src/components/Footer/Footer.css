@@ -1,0 +1,44 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 60px;
+  background-color: #3f4a5a;
+  color: white;
+  flex-wrap: wrap;
+}
+
+/* LEFT */
+.footer-left .logo {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.footer-left .e {
+  color: orange;
+}
+
+.social-icons i {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* CENTER */
+.footer-center h3,
+.footer-right h3 {
+  margin-bottom: 10px;
+}
+
+.footer-center p,
+.footer-right p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
