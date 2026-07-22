@@ -1,16 +1,43 @@
-# React + Vite
+# Programming Q&A Platform - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React frontend application for a programming question and answer platform.  
+This platform allows developers to ask technical questions, share knowledge, and collaborate with other developers.
 
-Currently, two official plugins are available:
+The frontend communicates with a RESTful backend API using Axios and provides authentication-based user experiences using JWT tokens.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User Registration
+- User Login and Authentication
+- JWT Token Management
+- Ask Programming Questions
+- View Community Questions
+- View Question Details
+- Submit Answers
+- Protected User Features
+- Responsive User Interface
+- Clean Component-Based Architecture
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+### Frontend Technologies
+
+- React.js
+- JavaScript (ES6+)
+- React Router DOM
+- Axios
+- CSS3
+- Vite
+
+### Backend Communication
+
+- REST API
+- JWT Authentication
+- HTTP Requests with Axios
+
+---
+
