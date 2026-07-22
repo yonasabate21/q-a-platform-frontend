@@ -61,15 +61,15 @@ const Login = () => {
       <div className="login-info">
         <h1>Programing Networks Q&A</h1>
 
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-          Quidem voluptate officiis beatae nobis pariatur omnis facere.
-        </p>
+      <p>
+        Join a community where developers ask questions, share knowledge,
+        and help each other solve programming challenges.
+      </p>
 
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-          Quidem voluptate officiis beatae nobis pariatur omnis facere.
-        </p>
+      <p>
+        Get answers from experienced developers, improve your coding skills,
+        and grow together through collaboration and learning.
+      </p>
 
         <button>HOW IT WORKS</button>
       </div>
